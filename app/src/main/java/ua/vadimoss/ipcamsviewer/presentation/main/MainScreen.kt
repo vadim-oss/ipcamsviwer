@@ -83,7 +83,7 @@ fun MainScreen(
         )
     }
 
-    // Fullscreen black root, TV style.
+    // Fullscreen black root, enter TV style.
     Box(
         modifier = modifier
             .fillMaxSize()
